@@ -7,7 +7,7 @@ apt update -y
 apt install git -y
 
 # Clone the repository
-git clone https://github.com/nafigamer0/Omega-Panel-V3.git
+git clone https://github.com/NotFlexxy-1/hyperPANEL.git
 
 # Go into the directory
 cd Omega-Panel-V3
