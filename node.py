@@ -1,19 +1,3 @@
-"""Recovered from Py-Fuscate payload.
-
-Scaffolding (imports, literal top-level constants, function names,
-argument names, decorator chains) was reconstructed from the marshaled
-bytecode and is exact. Function bodies come from Decompyle++ (pycdc);
-any 'WARNING: Decompyle incomplete' marker below is emitted verbatim
-by the decompiler and marks regions it could not translate. Nothing
-has been invented in those places.
-"""
-
-__doc__ = (
-    '\nVPS Manager - Node Agent (LXC)\nRuns on each remote VPS node. Handles all LXC '
-    'operations.\nPanel communicates with this agent via HTTP API.\n\nUsage:\n  pip3 in'
-    'stall flask psutil\n  python3 node.py\n\nOr just run this file — it auto-installs'
-    ' dependencies.\n'
-)
 import os
 import sys
 import json
