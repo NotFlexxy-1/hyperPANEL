@@ -1,13 +1,3 @@
-"""Recovered from Py-Fuscate payload.
-
-Scaffolding (imports, literal top-level constants, function names,
-argument names, decorator chains) was reconstructed from the marshaled
-bytecode and is exact. Function bodies come from Decompyle++ (pycdc);
-any 'WARNING: Decompyle incomplete' marker below is emitted verbatim
-by the decompiler and marks regions it could not translate. Nothing
-has been invented in those places.
-"""
-
 import os
 import pty
 import random
