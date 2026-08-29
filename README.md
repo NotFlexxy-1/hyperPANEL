@@ -1,4 +1,4 @@
-# Omega Panel V3
+# hyperPANEL V1
 
 A full-featured VPS management website built with Flask, LXC/LXD, and modern web technologies.
 
