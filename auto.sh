@@ -10,7 +10,7 @@ apt install git -y
 git clone https://github.com/NotFlexxy-1/hyperPANEL.git
 
 # Go into the directory
-cd Omega-Panel-V3
+cd hyperPANEL
 
 # Give execute permission (just in case)
 chmod +x setup.sh
